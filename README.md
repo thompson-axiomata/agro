@@ -1,8 +1,12 @@
-## Agronomy Ontology · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Agronomy Ontology · Independent study guide
 
 [Explore Agronomy Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#agro-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/agro/) · [Publisher resource](https://obofoundry.org/ontology/agro.html)
 
 2022-11-02 · CGIAR. Release OWL, including its merged imports. [Publisher download](https://raw.githubusercontent.com/AgriculturalSemantics/agro/fee03c846051cb96bb559086fcb169db34bb3959/agro.owl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Agronomy Ontology (AgrO) architecture: top level, reused ontologies, domain"></a>
+
+**[Starter kit](axiomata/README.md)**: load it into Oxigraph and run sample queries.
 
 <p align="center"><a href="https://thompson-axiomata.github.io/agro/"><img src="https://raw.githubusercontent.com/thompson-axiomata/agro/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Agronomy Ontology, 32 of its best-connected classes"></a></p>
 
