@@ -1,3 +1,35 @@
+## Agronomy Ontology · Independent study guide
+
+[Explore Agronomy Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#agro-official) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/agro/) · [Publisher resource](https://obofoundry.org/ontology/agro.html)
+
+2022-11-02 · CGIAR. Release OWL, including its merged imports. [Publisher download](https://raw.githubusercontent.com/AgriculturalSemantics/agro/fee03c846051cb96bb559086fcb169db34bb3959/agro.owl)
+
+<p align="center"><a href="https://thompson-axiomata.github.io/agro/"><img src="https://raw.githubusercontent.com/thompson-axiomata/agro/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Agronomy Ontology, 32 of its best-connected classes"></a></p>
+
+| | |
+|---|---|
+| **Documentation** | [Term reference with embedded WebVOWL](https://thompson-axiomata.github.io/agro/) · 864 classes, 0 properties |
+| **Persistent IRI** | <http://purl.obolibrary.org/obo/agro.owl> ([OBO PURL](https://obofoundry.org/id-policy)) |
+| **Thompson Axiomata namespace** | <https://thompsonaxiomata.com/ns/agro> |
+| **Atlas record** | <https://thompsonaxiomata.com/atlas/record/agro/> |
+| **License** | [CC BY 4.0](https://obofoundry.org/ontology/agro.html) |
+
+Describe field trials with shared terms for practices, techniques and variables such as tillage and irrigation.
+
+```mermaid
+flowchart LR
+    A["Plot"] -->|"receives"| B["Drip irrigation"]
+    B -->|"affects"| C["Grain yield"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This Thompson Axiomata fork follows [AgriculturalSemantics/agro](https://github.com/AgriculturalSemantics/agro) at [`fee03c8460`](https://github.com/AgriculturalSemantics/agro/commit/fee03c846051cb96bb559086fcb169db34bb3959). The diagram, documentation and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+<p><img src="https://raw.githubusercontent.com/thompson-axiomata/agro/axiomata-docs/resources/brand-mark.svg" width="20" alt=""> Guide by <a href="https://thompsonaxiomata.com/about?utm_source=github&utm_medium=readme&utm_campaign=agro">Brent Alexander Thompson</a>, <a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=agro">Thompson Axiomata LLC</a> · <a href="https://thompsonaxiomata.com/services/ontology-development?utm_source=github&utm_medium=readme&utm_campaign=agro">Ontology development</a> · <a href="https://thompsonaxiomata.com/services/permanent-identifiers?utm_source=github&utm_medium=readme&utm_campaign=agro">Permanent identifiers</a> · <a href="https://learn.thompsonaxiomata.com/?utm_source=github&utm_medium=readme&utm_campaign=agro">Learn</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=readme&utm_campaign=agro">Book a call</a></p>
+
+---
+
 [![Build Status](https://travis-ci.org/AgriculturalSemantics/agro.svg?branch=master)](https://travis-ci.org/AgriculturalSemantics/agro) [![DOI](https://zenodo.org/badge/60259622.svg)](https://zenodo.org/badge/latestdoi/60259622)
 
 # AgrO
