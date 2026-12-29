@@ -4,6 +4,8 @@
 AgrO, the Agronomy Ontology, describes agronomic practices, techniques, and variables used in agronomic experiments. AgrO is being built using traits identified by agronomists, the ICASA variables, and other existing ontologies such as ENVO, UO, PATO, IAO, and CHEBI. Further, AgrO powers AgroFIMS, the Agronomy Fieldbook and Information Management System modeled on a CGIAR Breeding Management System to capture agronomic data.
 
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 # Requesting a new term or suggesting an edit of existing terms
 
 We welcome your contribution to the ontology. If you notice a term is missing or would like to suggest any update (definition, name, synonym, position) of an existing term, please open a new issue following the steps below to submit your request.

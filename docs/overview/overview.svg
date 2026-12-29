@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 1349" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Agronomy Ontology (AgrO) architecture</title>
+<desc id="d">Top level: Continuants, Occurrents; Reused ontologies: Environment Ontology, ChEBI chemicals, Units (UO), NCBI Taxonomy, Plant Trait Ontology, Information artifacts (IAO), PATO qualities, OBI investigations; Domain: agricultural process, agricultural implement, pest control date, agronomic fertilizer, application method, nitrogen area density, irrigation date, mulch</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Agronomy Ontology (AgrO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Field practices, inputs and measurements</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">4,117 classes · 205 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="152.0" rx="16" fill="#e8edf3"/><rect x="24" y="176.0" width="6" height="152.0" rx="3" fill="#0c2946"/>
+<text x="46.0" y="210.0" font-size="18" fill="#0c2946" font-weight="700">Top level</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Basic Formal Ontology,</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">ISO/IEC 21838-2</text>
+<rect x="24" y="384.0" width="1710.0" height="385.0" rx="16" fill="#e6f0f4"/><rect x="24" y="384.0" width="6" height="385.0" rx="3" fill="#23617a"/>
+<text x="46.0" y="418.0" font-size="18" fill="#23617a" font-weight="700">Reused ontologies</text>
+<text x="46.0" y="441.0" font-size="13" fill="#4c5d69" font-weight="400">Terms imported from other</text>
+<text x="46.0" y="459.0" font-size="13" fill="#4c5d69" font-weight="400">OBO projects</text>
+<rect x="24" y="850.0" width="1710.0" height="385.0" rx="16" fill="#e2f3f1"/><rect x="24" y="850.0" width="6" height="385.0" rx="3" fill="#008881"/>
+<text x="46.0" y="884.0" font-size="18" fill="#008881" font-weight="700">Domain</text>
+<text x="46.0" y="907.0" font-size="13" fill="#4c5d69" font-weight="400">Main branches defined here</text>
+<path d="M1183.0 404.0L1183.0 381.0Q1183.0 372.0 1174.0 372.0L836.0 372.0Q827.0 372.0 827.0 363.0L827.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 404.0L1549.0 381.0Q1549.0 372.0 1540.0 372.0L836.0 372.0Q827.0 372.0 827.0 363.0L827.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M443.0 516.0L443.0 541.2Q443.0 546.2 438.0 546.2L438.0 546.2Q433.0 546.2 433.0 551.2L433.0 637.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M817.0 404.0L817.0 377.0Q817.0 372.0 822.0 372.0L822.0 372.0Q827.0 372.0 827.0 367.0L827.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1541.0 749.0L1541.0 800.5Q1541.0 809.5 1532.0 809.5L1184.0 809.5Q1175.0 809.5 1175.0 800.5L1175.0 749.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M469.0 637.0L469.0 615.8Q469.0 606.8 478.0 606.8L617.0 606.8Q626.0 606.8 626.0 597.8L626.0 381.0Q626.0 372.0 635.0 372.0L818.0 372.0Q827.0 372.0 827.0 363.0L827.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1165.0 637.0L1165.0 615.8Q1165.0 606.8 1156.0 606.8L635.0 606.8Q626.0 606.8 626.0 597.8L626.0 381.0Q626.0 372.0 635.0 372.0L818.0 372.0Q827.0 372.0 827.0 363.0L827.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M791.0 749.0L791.0 830.8Q791.0 839.8 782.0 839.8L452.0 839.8Q443.0 839.8 443.0 830.8L443.0 749.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M799.0 870.0L799.0 788.2Q799.0 779.2 808.0 779.2L818.0 779.2Q827.0 779.2 827.0 770.2L827.0 749.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 870.0L451.0 818.5Q451.0 809.5 460.0 809.5L617.0 809.5Q626.0 809.5 626.0 800.5L626.0 615.8Q626.0 606.8 626.0 597.8L626.0 381.0Q626.0 372.0 635.0 372.0L818.0 372.0Q827.0 372.0 827.0 363.0L827.0 308.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1175.0 870.0L1175.0 788.2Q1175.0 779.2 1175.0 770.2L1175.0 749.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1549.0 870.0L1549.0 848.8Q1549.0 839.8 1540.0 839.8L1367.0 839.8Q1358.0 839.8 1358.0 830.8L1358.0 585.5Q1358.0 576.5 1349.0 576.5L1202.0 576.5Q1193.0 576.5 1193.0 567.5L1193.0 516.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M451.0 1103.0L451.0 1021.2Q451.0 1012.2 442.0 1012.2L300.0 1012.2Q291.0 1012.2 291.0 1003.2L291.0 788.2Q291.0 779.2 300.0 779.2L434.0 779.2Q443.0 779.2 443.0 770.2L443.0 749.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1531.0 1103.0L1531.0 1081.8Q1531.0 1072.8 1522.0 1072.8L1367.0 1072.8Q1358.0 1072.8 1358.0 1063.8L1358.0 788.2Q1358.0 779.2 1349.0 779.2L1184.0 779.2Q1175.0 779.2 1175.0 770.2L1175.0 749.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M835.0 1103.0L835.0 1081.8Q835.0 1072.8 844.0 1072.8L1349.0 1072.8Q1358.0 1072.8 1358.0 1063.8L1358.0 788.2Q1358.0 779.2 1349.0 779.2L1184.0 779.2Q1175.0 779.2 1175.0 770.2L1175.0 749.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M1183.0 1103.0L1183.0 1021.2Q1183.0 1012.2 1174.0 1012.2L1001.0 1012.2Q992.0 1012.2 992.0 1003.2L992.0 848.8Q992.0 839.8 1001.0 839.8L1349.0 839.8Q1358.0 839.8 1358.0 830.8L1358.0 585.5Q1358.0 576.5 1349.0 576.5L1202.0 576.5Q1193.0 576.5 1193.0 567.5L1193.0 516.0" fill="none" stroke-width="2" stroke="#0c2946" marker-end="url(#s)"/>
+<path d="M443.0 982.0L443.0 1033.5Q443.0 1042.5 452.0 1042.5L764.0 1042.5Q773.0 1042.5 773.0 1033.5L773.0 982.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M443.0 982.0L443.0 1033.5Q443.0 1042.5 452.0 1042.5L764.0 1042.5Q773.0 1042.5 773.0 1033.5L773.0 982.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1229.0 516.0L1229.0 597.8Q1229.0 606.8 1238.0 606.8L1496.0 606.8Q1505.0 606.8 1505.0 597.8L1505.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1229.0 516.0L1229.0 597.8Q1229.0 606.8 1238.0 606.8L1496.0 606.8Q1505.0 606.8 1505.0 597.8L1505.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1157.0 516.0L1157.0 537.2Q1157.0 546.2 1166.0 546.2L1192.0 546.2Q1201.0 546.2 1201.0 555.2L1201.0 637.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1157.0 516.0L1157.0 537.2Q1157.0 546.2 1166.0 546.2L1192.0 546.2Q1201.0 546.2 1201.0 555.2L1201.0 637.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 982.0L1175.0 1033.5Q1175.0 1042.5 1166.0 1042.5L854.0 1042.5Q845.0 1042.5 845.0 1033.5L845.0 982.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 982.0L1175.0 1033.5Q1175.0 1042.5 1166.0 1042.5L854.0 1042.5Q845.0 1042.5 845.0 1033.5L845.0 982.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M835.0 870.0L835.0 818.5Q835.0 809.5 844.0 809.5L983.0 809.5Q992.0 809.5 992.0 800.5L992.0 585.5Q992.0 576.5 1001.0 576.5L1112.0 576.5Q1121.0 576.5 1121.0 567.5L1121.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M835.0 870.0L835.0 818.5Q835.0 809.5 844.0 809.5L983.0 809.5Q992.0 809.5 992.0 800.5L992.0 585.5Q992.0 576.5 1001.0 576.5L1112.0 576.5Q1121.0 576.5 1121.0 567.5L1121.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1567.0 1103.0L1567.0 1021.2Q1567.0 1012.2 1576.0 1012.2L1684.0 1012.2Q1693.0 1012.2 1693.0 1003.2L1693.0 585.5Q1693.0 576.5 1684.0 576.5L1550.0 576.5Q1541.0 576.5 1541.0 567.5L1541.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1567.0 1103.0L1567.0 1021.2Q1567.0 1012.2 1576.0 1012.2L1684.0 1012.2Q1693.0 1012.2 1693.0 1003.2L1693.0 585.5Q1693.0 576.5 1684.0 576.5L1550.0 576.5Q1541.0 576.5 1541.0 567.5L1541.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M799.0 1103.0L799.0 1017.2Q799.0 1012.2 804.0 1012.2L804.0 1012.2Q809.0 1012.2 809.0 1007.2L809.0 982.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M799.0 1103.0L799.0 1017.2Q799.0 1012.2 804.0 1012.2L804.0 1012.2Q809.0 1012.2 809.0 1007.2L809.0 982.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1549.0 637.0L1549.0 555.2Q1549.0 546.2 1558.0 546.2L1568.0 546.2Q1577.0 546.2 1577.0 537.2L1577.0 516.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1549.0 637.0L1549.0 555.2Q1549.0 546.2 1558.0 546.2L1568.0 546.2Q1577.0 546.2 1577.0 537.2L1577.0 516.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M817.0 637.0L817.0 555.2Q817.0 546.2 826.0 546.2L983.0 546.2Q992.0 546.2 992.0 537.2L992.0 349.0Q992.0 340.0 983.0 340.0L800.0 340.0Q791.0 340.0 791.0 331.0L791.0 308.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M817.0 637.0L817.0 555.2Q817.0 546.2 826.0 546.2L983.0 546.2Q992.0 546.2 992.0 537.2L992.0 349.0Q992.0 340.0 983.0 340.0L800.0 340.0Q791.0 340.0 791.0 331.0L791.0 308.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="548.2" y="1031.5" width="119.5" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="608.0" y="1047.0" font-size="13" fill="#8a4315" text-anchor="middle">participates in</text>
+<rect x="1300.3" y="595.8" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1367.0" y="611.2" font-size="13" fill="#8a4315" text-anchor="middle">characteristic of</text>
+<rect x="1133.0" y="535.2" width="91.9" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1179.0" y="550.8" font-size="13" fill="#8a4315" text-anchor="middle">has quality</text>
+<rect x="943.4" y="1031.5" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1010.0" y="1047.0" font-size="13" fill="#8a4315" text-anchor="middle">characteristic of</text>
+<rect x="874.5" y="798.5" width="78.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="913.5" y="814.0" font-size="13" fill="#8a4315" text-anchor="middle">occurs in</text>
+<rect x="1550.3" y="565.5" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1617.0" y="581.0" font-size="13" fill="#8a4315" text-anchor="middle">characteristic of</text>
+<rect x="737.4" y="1001.2" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="804.0" y="1016.8" font-size="13" fill="#8a4315" text-anchor="middle">characteristic of</text>
+<rect x="1496.3" y="535.2" width="133.3" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1563.0" y="550.8" font-size="13" fill="#8a4315" text-anchor="middle">characteristic of</text>
+<rect x="818.0" y="329.0" width="147.1" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="891.5" y="344.5" font-size="13" fill="#8a4315" text-anchor="middle">has specified input</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Continuants</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">25</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >independent continuant</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >specifically dependent continuant</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >generically dependent continuant</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#0c2946" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#0c2946"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Occurrents</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">9</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >process</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >temporal region</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >process boundary</text>
+<rect x="1057.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Environment Ontology</text>
+<text x="1281.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">644</text>
+<text x="1069.0" y="458.0" font-size="13.5" fill="#19242d" >environmental material</text>
+<text x="1069.0" y="479.0" font-size="13.5" fill="#19242d" >astronomical body part</text>
+<text x="1069.0" y="500.0" font-size="13.5" fill="#19242d" >environmental system process</text>
+<rect x="1423.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="427.0" font-size="15" fill="#fff" font-weight="700">ChEBI chemicals</text>
+<text x="1647.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">581</text>
+<text x="1435.0" y="458.0" font-size="13.5" fill="#19242d" >chemical entity</text>
+<text x="1435.0" y="479.0" font-size="13.5" fill="#19242d" >role</text>
+<text x="1435.0" y="500.0" font-size="13.5" fill="#19242d" >subatomic particle</text>
+<rect x="325.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="427.0" font-size="15" fill="#fff" font-weight="700">Units (UO)</text>
+<text x="549.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">527</text>
+<text x="337.0" y="458.0" font-size="13.5" fill="#19242d" >unit</text>
+<text x="337.0" y="479.0" font-size="13.5" fill="#19242d" >prefix</text>
+<rect x="691.0" y="404.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 414.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="427.0" font-size="15" fill="#fff" font-weight="700">NCBI Taxonomy</text>
+<text x="915.0" y="427.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">400</text>
+<text x="703.0" y="458.0" font-size="13.5" fill="#19242d" >root</text>
+<text x="703.0" y="479.0" font-size="13.5" fill="#19242d" >Archaea</text>
+<rect x="1423.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1423.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1435.0" y="660.0" font-size="15" fill="#fff" font-weight="700">Plant Trait Ontology</text>
+<text x="1647.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">300</text>
+<text x="1435.0" y="691.0" font-size="13.5" fill="#19242d" >plant morphology trait</text>
+<text x="1435.0" y="712.0" font-size="13.5" fill="#19242d" >biochemical trait</text>
+<text x="1435.0" y="733.0" font-size="13.5" fill="#19242d" >yield trait</text>
+<rect x="325.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M325.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="337.0" y="660.0" font-size="13" fill="#fff" font-weight="700">Information artifacts (IA…</text>
+<text x="549.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">185</text>
+<text x="337.0" y="691.0" font-size="13.5" fill="#19242d" >information content entity</text>
+<text x="337.0" y="712.0" font-size="13.5" fill="#19242d" >documenting</text>
+<text x="337.0" y="733.0" font-size="13.5" fill="#19242d" >publishing process</text>
+<rect x="1057.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M1057.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="1069.0" y="660.0" font-size="15" fill="#fff" font-weight="700">PATO qualities</text>
+<text x="1281.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">159</text>
+<text x="1069.0" y="691.0" font-size="13.5" fill="#19242d" >quality</text>
+<text x="1069.0" y="712.0" font-size="13.5" fill="#19242d" >yellow</text>
+<text x="1069.0" y="733.0" font-size="13.5" fill="#19242d" >grey</text>
+<rect x="691.0" y="637.0" width="236" height="112" rx="10" fill="#fff" stroke="#23617a" stroke-width="1.4"/><path d="M691.0 647.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#23617a"/>
+<text x="703.0" y="660.0" font-size="15" fill="#fff" font-weight="700">OBI investigations</text>
+<text x="915.0" y="660.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">131</text>
+<text x="703.0" y="691.0" font-size="13.5" fill="#19242d" >organism</text>
+<text x="703.0" y="712.0" font-size="13.5" fill="#19242d" >planned process</text>
+<text x="703.0" y="733.0" font-size="13.5" fill="#19242d" >value specification</text>
+<rect x="691.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="893.0" font-size="15" fill="#fff" font-weight="700">Agricultural process</text>
+<text x="915.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">175</text>
+<text x="703.0" y="924.0" font-size="13.5" fill="#19242d" >agronomic fertilization process</text>
+<text x="703.0" y="945.0" font-size="13.5" fill="#19242d" >pest control process</text>
+<text x="703.0" y="966.0" font-size="13.5" fill="#19242d" >harvest process</text>
+<rect x="325.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="893.0" font-size="15" fill="#fff" font-weight="700">Agricultural implement</text>
+<text x="549.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">99</text>
+<text x="337.0" y="924.0" font-size="13.5" fill="#19242d" >tractor</text>
+<text x="337.0" y="945.0" font-size="13.5" fill="#19242d" >weeding implement</text>
+<text x="337.0" y="966.0" font-size="13.5" fill="#19242d" >planting implement</text>
+<rect x="1057.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="893.0" font-size="15" fill="#fff" font-weight="700">Pest control date</text>
+<text x="1281.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">49</text>
+<text x="1069.0" y="924.0" font-size="13.5" fill="#19242d" >weeding date</text>
+<text x="1069.0" y="945.0" font-size="13.5" fill="#19242d" >mechanical pest control date</text>
+<text x="1069.0" y="966.0" font-size="13.5" fill="#19242d" >chemical pest control date</text>
+<rect x="1423.0" y="870.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 880.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="893.0" font-size="15" fill="#fff" font-weight="700">Agronomic fertilizer</text>
+<text x="1647.0" y="893.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">38</text>
+<text x="1435.0" y="924.0" font-size="13.5" fill="#19242d" >organic fertilizer</text>
+<text x="1435.0" y="945.0" font-size="13.5" fill="#19242d" >inorganic fertilizer</text>
+<text x="1435.0" y="966.0" font-size="13.5" fill="#19242d" >vermicompost</text>
+<rect x="325.0" y="1103.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 1113.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="1126.0" font-size="15" fill="#fff" font-weight="700">Application method</text>
+<text x="549.0" y="1126.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">26</text>
+<text x="337.0" y="1157.0" font-size="13.5" fill="#19242d" >broadcast application method</text>
+<text x="337.0" y="1178.0" font-size="13.5" fill="#19242d" >band application</text>
+<text x="337.0" y="1199.0" font-size="13.5" fill="#19242d" >drilling</text>
+<rect x="1423.0" y="1103.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 1113.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="1126.0" font-size="15" fill="#fff" font-weight="700">Nitrogen area density</text>
+<text x="1647.0" y="1126.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">24</text>
+<text x="1435.0" y="1157.0" font-size="13.5" fill="#19242d" >ammonium area density</text>
+<text x="1435.0" y="1178.0" font-size="13.5" fill="#19242d" >nitrate area density</text>
+<text x="1435.0" y="1199.0" font-size="13.5" fill="#19242d" >urea area density</text>
+<rect x="691.0" y="1103.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 1113.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="1126.0" font-size="15" fill="#fff" font-weight="700">Irrigation date</text>
+<text x="915.0" y="1126.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">19</text>
+<text x="703.0" y="1157.0" font-size="13.5" fill="#19242d" >localized irrigation date</text>
+<text x="703.0" y="1178.0" font-size="13.5" fill="#19242d" >surface irrigation date</text>
+<text x="703.0" y="1199.0" font-size="13.5" fill="#19242d" >sprinkler irrigation date</text>
+<rect x="1057.0" y="1103.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 1113.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="1126.0" font-size="15" fill="#fff" font-weight="700">Mulch</text>
+<text x="1281.0" y="1126.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">14</text>
+<text x="1069.0" y="1157.0" font-size="13.5" fill="#19242d" >tree prunings</text>
+<text x="1069.0" y="1178.0" font-size="13.5" fill="#19242d" >bark mulch</text>
+<text x="1069.0" y="1199.0" font-size="13.5" fill="#19242d" >paper mulch</text>
+<text x="46.0" y="1273.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 1269.0h44" stroke="#0c2946" stroke-width="2" marker-end="url(#s)"/>
+<text x="210.0" y="1273.0" font-size="13" fill="#4c5d69" >specializes</text>
+<path d="M298 1269.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="352.0" y="1273.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="588.0" y="1273.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 1293.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="1321.0" font-size="13" fill="#4c5d69" >Source: AgrO, repository release</text>
+</svg>
